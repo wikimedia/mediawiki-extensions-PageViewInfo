@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"pvi-desc": "Xonta informasion so łe vixite a ła pàjina a l’asion info",
+	"pvi-month-count": "Vixite a ła pàjina inte i ùltemi 30 jorni",
+	"pvi-invalidresponse": "Risposta mìa vàłida",
+	"pvi-cached-error": "Un tentativo presedente de recuperar sti dati no’l xe rivà a bon fin. Par łimitar el cargo de’l server, i tentativi novi i xe stà blocà par $1.",
+	"pvi-cached-error-title": "Un tentativo presedente de recuperar ła pàjina «$1» no’l xe rivà a bon fin. Par łimitar el cargo de’l server, i tentativi novi i xe stà blocà par $2."
+}

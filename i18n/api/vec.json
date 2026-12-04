@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-pageviewinfo-param-metric": "Ła métrica da doparar par contar łe vixite. Secondo el backend doparà, no tute łe métreghe łe podaria èsar suportà. Te połi doparar l’API siteinfo ([[Special:ApiHelp/query+siteinfo|action=query&meta=siteinfo]]) par controłar cuałe che łe xe suportà, soto <samp>pageviewservice-supported-metrics</samp> / ''nome de’l mòduło'' (<samp>siteviews</samp>, <samp>mostviewed</samp>, ecc.)",
+	"apihelp-pageviewinfo-paramvalue-metric-pageviews": "Vixite sénpleçi a łe pàjine.",
+	"apihelp-pageviewinfo-paramvalue-metric-uniques": "Vixitadori ùnichi.",
+	"apihelp-pageviewinfo-param-days": "El nùmaro de jorni da mostrar.",
+	"apihelp-query+pageviews-summary": "Mostra i dati de vixita par ogni pàjina (el nùmaro giornałiero de vixite par ognun dei ùltemi <var>$1days</var> jorni).",
+	"apihelp-query+pageviews-extended-description": "El formato de’l rexułtato el xe tìtoło de ła pàjina (co trati basi) => data (Ymd) => contejo.",
+	"apihelp-query+pageviews-example": "Mostra łe statìsteghe de łe vixite par ła pàjina prinsipałe.",
+	"apihelp-query+siteviews-summary": "Mostra i dati de vixita par tuto el sito (i totałi giornałieri de vixite par ognun dei ùltemi <var>$1days</var> jorni).",
+	"apihelp-query+siteviews-extended-description": "El formato de’l rexułtato el xe data (Ymd) => contejo.",
+	"apihelp-query+siteviews-example": "Mostra i totałi de łe vixite par tuto el sito.",
+	"apihelp-query+siteviews-example2": "Mostra i totałi dei vixitadori ùnichi par tuto el sito.",
+	"apihelp-query+mostviewed-summary": "Ełenca łe pàjine pì vardà (in baxe a’l contejo de łe vixite de l’ùltemo jorno).",
+	"apihelp-query+mostviewed-param-limit": "El nùmaro de pàjine da retornar.",
+	"apihelp-query+mostviewed-example": "Ełenca łe prime 10 pàjine.",
+	"apihelp-query+mostviewed-example2": "Mostra i dati de vixita par ognuna de łe prime 10 pàjine."
+}
