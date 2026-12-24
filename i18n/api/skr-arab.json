@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-pageviewinfo-param-metric": "نظارے گݨݨ کیتے ورتݨ آلا پیمانہ۔ ورتے گئے بیک اینڈ تے منحصر، سارے پیمانے سہارا ݙتے گئے کائنی تھی سڳدے۔ تساں siteinfo API ([[Special:ApiHelp/query+siteinfo|action=query&meta=siteinfo]]) ورت سڳدے ہو ایہ ݙیکھݨ کیتے جو کہڑے سہارا ݙتے گئے ہن، <samp>pageviewservice-supported-metrics</samp> / ''ماڈیول ناں'' (<samp>siteviews</samp>, <samp>mostviewed</samp> وغیرہ) ہیٹھ۔",
+	"apihelp-pageviewinfo-paramvalue-metric-pageviews": "سادہ صفحہ نظارے۔",
+	"apihelp-pageviewinfo-paramvalue-metric-uniques": "منفرد ملاقاتی۔",
+	"apihelp-pageviewinfo-param-days": "ݙکھاوݨ آلے ݙینہاں دی تعداد۔",
+	"apihelp-query+pageviews-summary": "فی صفحہ صفحہ نظارہ ڈیٹا ݙکھیندی ہے (پچھلے <var>$1days</var> ݙینہاں وچوں ہر ہک کیتے روزانہ صفحہ نظاریاں دی ڳݨتری)۔",
+	"apihelp-query+pageviews-extended-description": "نتیجہ فارمیٹ صفحہ عنوان (انڈر اسکوراں نال) => تریخ (Ymd) => ڳݨتی ہے۔",
+	"apihelp-query+pageviews-example": "مرکزی صفحے کیتے صفحہ نظارہ اعداد و شمار ݙکھائو۔",
+	"apihelp-query+siteviews-summary": "سائٹ بھر صفحہ نظارہ ڈیٹا ݙکھیندے (آخری <var>$1days</var> ݙینہاں وچوں ہر ہک کیتے روزانہ صفحہ نظارہ کُل)۔",
+	"apihelp-query+siteviews-extended-description": "نتیجہ فارمیٹ تریخ (Ymd) => ڳݨتی ہے۔",
+	"apihelp-query+siteviews-example": "سائٹ بھر صفحہ نظارہ کُل ݙکھائو۔",
+	"apihelp-query+siteviews-example2": "سائٹ بھر منفرد ملاقاتی کُل ݙکھائو۔",
+	"apihelp-query+mostviewed-summary": "سب توں ودھ ݙٹھے گئے صفحے ڳݨدے (آخری ݙینہہ دی صفحہ نظارہ ڳݨتی تے مبنی)۔",
+	"apihelp-query+mostviewed-param-limit": "واپس کرݨ آلے صفحیاں دی تعداد۔",
+	"apihelp-query+mostviewed-example": "سب توں اُتے آلے 10 صفحے ڳݨو۔",
+	"apihelp-query+mostviewed-example2": "سب توں اُتے آلے 10 صفحیاں وچوں ہر ہک کیتے صفحہ نظارہ ڈیٹا ݙکھائو۔"
+}
