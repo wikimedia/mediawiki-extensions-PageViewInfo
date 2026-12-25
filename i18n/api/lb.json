@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Robby"
+			"Robby",
+			"Volvox"
 		]
 	},
-	"apihelp-pageviewinfo-param-days": "D'Zuel vun den Deeg déi gewise solle ginn."
+	"apihelp-pageviewinfo-param-days": "D'Zuel vun den Deeg déi gewise solle ginn.",
+	"apihelp-query+mostviewed-param-limit": "D'Zuel vun de Säite fir zeréckzeginn."
 }
